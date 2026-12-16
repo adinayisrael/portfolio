@@ -1,68 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Adina's Portfolio | About</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="styles.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-
     <header>
-        <h1>About & Contact</h1>
+        <h1>About &amp; Contact</h1>
 
-<nav aria-label="Main navigation">            <a href="index.html">Home</a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
             <a href="projects.html">Projects/Work</a>
             <a href="about.html">About/Contact</a>
         </nav>
     </header>
-<main>
 
-  <main aria-label="Main content">
-
-    <section class="flex-container">
-
-        <div class="flex-box">
+    <main aria-label="Main content">
+        <section>
             <h2>About Me</h2>
-            <p>
-                Hi, I'm Adina! I'm an IT student developing my skills in technology,
-                web development, and problem solving.
-            </p>
-        </div>
+            <p>Hi, I'm Adina! I'm an IT student developing my skills in technology, web development, and problem solving.</p>
+        </section>
 
-        <div class="flex-box">
+        <section>
             <h2>Contact Me</h2>
-            <p>Contact information will go here.</p>
-        </div>
 
-    </section>
+            <form id="contactForm">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
 
-    <section>
-    <h2>Contact Me</h2>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
 
-    
-    <form id="contactForm">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required
-        >
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </p>
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
+                <button type="submit">Send Message</button>
+                <p id="formFeedback" role="status"></p>
+            </form>
+        </section>
+    </main>
 
-        <label for="message">Message:</label>
-        <textarea id="message" name="message" required></textarea>
-
-        <button type="submit">Send Message</button>
-    </form>
-</section>
-
-</main>
+    <script src="script.js"></script>
 </body>
-
 </html>
